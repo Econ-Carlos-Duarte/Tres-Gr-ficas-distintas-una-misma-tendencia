@@ -220,6 +220,108 @@
           </div>
           <figcaption><strong>Método y lectura:</strong> Reconstrucción propia de Carlos Duarte mediante un mecanismo dinámico sobre series históricas unificadas (BCV, A. Baptista, OVF, IvanStat, Datosmacro de Expansión y Wikipedia), en dólares constantes de 1970. Sitúa el máximo histórico de bienestar real en <strong>1964 (US$ 1.405 per cápita)</strong> y registra una caída sostenida hasta niveles inferiores a 1921 en el tramo reciente.</figcaption>
         </figure>
+                <figure class="study-card" data-study="duarte">
+          <div class="figure-meta">
+            <span class="figure-label">Figura 4 · Validación logarítmica y econométrica</span>
+            <span class="figure-period">Cobertura: 1922–2025 (T = 104 observaciones)</span>
+          </div>
+          <h3>Duarte (2026): Logaritmo natural del PIB per cápita real (ln PIBpc, US$ constantes de 1970)</h3>
+          <div class="image-frame">
+            <img src="img/Grafica%20LN%20PIBpc%20base%201970%20Carlos%20Duarte.png" alt="Gráfica INGRESOpc (LN PIBpc) en US$ constantes de 1970 (1922-2025) de Econ. Carlos Duarte (2026)">
+          </div>
+          <figcaption><strong>Validación de la serie en niveles:</strong> Representa exactamente la misma serie de la Figura 3. Como <code>ln(&middot;)</code> es estrictamente creciente, conserva cada año de subida o bajada y el máximo histórico de <strong>1964 (US$ 1.405 per cápita)</strong>. Los valores negativos entre <strong>2020 y 2024</strong> son matemáticamente válidos y corresponden a niveles positivos menores a US$ 1 constante de 1970 (<code>e<sup>0</sup> = 1</code>).</figcaption>
+          <div class="table-wrap" style="margin-top: 1rem;">
+            <table>
+              <caption>Pruebas de raíz unitaria y estacionariedad en ln(PIBpc), 1922–2025 (T = 104)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Prueba y especificación</th>
+                  <th scope="col">Estadístico</th>
+                  <th scope="col">p-value</th>
+                  <th scope="col">Valores críticos (1% / 5% / 10%)</th>
+                  <th scope="col">Resultado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ADF en niveles ln(PIBpc) (constante + tendencia, AIC, 11 rezagos)</td>
+                  <td>−0,3731</td>
+                  <td>0,9877</td>
+                  <td>−4,0607 / −3,4593 / −3,1556</td>
+                  <td>No se rechaza raíz unitaria</td>
+                </tr>
+                <tr>
+                  <td>ADF en niveles ln(PIBpc) (constante + tendencia, BIC, 1 rezago)</td>
+                  <td>−1,5267</td>
+                  <td>0,8198</td>
+                  <td>—</td>
+                  <td>Confirma no estacionariedad</td>
+                </tr>
+                <tr>
+                  <td>ADF en primera diferencia &Delta;ln(PIBpc) (constante, AIC, 0 rezagos)</td>
+                  <td>−5,7322</td>
+                  <td>0,0000</td>
+                  <td>−3,4961 / −2,8903 / −2,5821</td>
+                  <td>Rechaza al 1%: serie I(1)</td>
+                </tr>
+                <tr>
+                  <td>Zivot-Andrews en niveles (intercepto y tendencia, AIC, 11 rezagos)</td>
+                  <td>−2,433</td>
+                  <td>0,996</td>
+                  <td>−5,58 / −5,07 / −4,83</td>
+                  <td>No rechaza con 1 quiebre endógeno</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap" style="margin-top: 1rem;">
+            <table>
+              <caption>Regímenes y quiebres estructurales en &Delta;ln(PIBpc) (mínimo 10 años por régimen)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Especificación</th>
+                  <th scope="col">Tramo</th>
+                  <th scope="col">Media &Delta;ln</th>
+                  <th scope="col">Tasa anual compuesta</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2 quiebres (1965 y 2014)</td>
+                  <td>1923–1964</td>
+                  <td>+0,0396</td>
+                  <td>+4,03%</td>
+                </tr>
+                <tr>
+                  <td>2 quiebres (1965 y 2014)</td>
+                  <td>1965–2013</td>
+                  <td>−0,0808</td>
+                  <td>−7,76%</td>
+                </tr>
+                <tr>
+                  <td>2 quiebres (1965 y 2014)</td>
+                  <td>2014–2025</td>
+                  <td>−0,2735</td>
+                  <td>−23,93%</td>
+                </tr>
+                <tr>
+                  <td>Sensibilidad: 3 quiebres (1974, 1989, 2014)</td>
+                  <td>1923–1973 / 1974–1988 / 1989–2013 / 2014–2025</td>
+                  <td>—</td>
+                  <td>+2,64% / −13,50% / −5,64% / −23,93%</td>
+                </tr>
+                <tr>
+                  <td>Sensibilidad: 4 quiebres (1940, 1979, 1989, 2014)</td>
+                  <td>1923–1939 / 1940–1978 / 1979–1988 / 1989–2013 / 2014–2025</td>
+                  <td>—</td>
+                  <td>+8,12% / −0,94% / −16,53% / −5,64% / −23,93%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top: 0.9rem; font-size: 0.92rem; color: var(--muted);">El repunte de 2021–2025 es real en tasas recientes (amplificado en términos per cápita por la contracción demográfica), pero no revierte la tendencia negativa ni saca a la serie del régimen iniciado en 2014 (<strong>−23,93%</strong> anual promedio en 2014–2025); en escala lineal luce casi plano por efecto de escala sobre una base comprimida y por el ajuste cambiario aplicado frente a las series estándar del FMI o del Banco Mundial.</p>
+        </figure>
+
       </div>
     </section>
     <section aria-labelledby="tabla">
