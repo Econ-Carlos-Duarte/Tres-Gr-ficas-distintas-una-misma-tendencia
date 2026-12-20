@@ -320,7 +320,176 @@
             </table>
           </div>
           <p style="margin-top: 0.9rem; font-size: 0.92rem; color: var(--muted);">El repunte de 2021–2025 es real en tasas recientes (amplificado en términos per cápita por la contracción demográfica), pero no revierte la tendencia negativa ni saca a la serie del régimen iniciado en 2014 (<strong>−23,93%</strong> anual promedio en 2014–2025); en escala lineal luce casi plano por efecto de escala sobre una base comprimida y por el ajuste cambiario aplicado frente a las series estándar del FMI o del Banco Mundial.</p>
-        </figure>
+                  <h4 style="font-family: Georgia, 'Times New Roman', serif; font-size: 1.12rem; margin: 1.4rem 0 0.65rem; color: var(--accent);">Robustez econométrica complementaria en ln(PIBpc), 1922–2025</h4>
+          <p style="font-size: 0.92rem; color: var(--muted);"><strong>Alcance técnico:</strong> Las pruebas formales se estiman sobre <code>ln(PIBpc)</code> (no sobre el nivel lineal <code>PIBpc</code>) para evitar heterocedasticidad severa de escala a lo largo de más de tres órdenes de magnitud (US$ 1.405 en 1964 hasta valores inferiores a US$ 1 entre 2020 y 2024, donde <code>ln(PIBpc) &lt; 0</code> sigue siendo válido porque <code>y &gt; 0</code>). Los diez saltos anuales más extremos coinciden con episodios reales de represión o corrección cambiaria e inflación (sin saltos artificiales de empalme).</p>
+          <p style="font-size: 0.92rem; color: var(--muted);"><strong>Estacionariedad por tramos (KPSS global frente a residuos centrados):</strong> Sobre toda la muestra 1923–2025 (<code>n = 103</code>), KPSS en primera diferencia rechaza una única media constante (<strong>0,7843</strong>, <code>p &lt; 0,01</code>, <code>L = 4</code>), lo que no indica sobre-diferenciación sino cambio de régimen. Al centrar <code>&Delta;ln(PIBpc)</code> en la media de cada tramo, KPSS cae a <strong>0,0553</strong> (<code>p = 0,1000</code>, <code>L = 1</code>) bajo L2 (1965, 2014) y a <strong>0,0642</strong> (<code>p = 0,1000</code>, <code>L = 2</code>) bajo L1 (1965, 1979), muy por debajo del valor crítico al 10% (<strong>0,347</strong>).</p>
+          <div class="table-wrap" style="margin-top: 1rem;">
+            <table>
+              <caption>Tabla 1 — Estacionariedad por régimen en &Delta;ln(PIBpc) (1923–2025, n = 103)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Esquema y tramo</th>
+                  <th scope="col">n</th>
+                  <th scope="col">Media &Delta;ln</th>
+                  <th scope="col">Mediana &Delta;ln</th>
+                  <th scope="col">KPSS (p, rezagos)</th>
+                  <th scope="col">ADF (p, rezagos)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>L2: 1923–1964</td>
+                  <td>42</td>
+                  <td>+0,0396</td>
+                  <td>+0,0380</td>
+                  <td>0,2999 (0,1000, L=2)</td>
+                  <td>−4,9737 (0,0000, L=0)</td>
+                </tr>
+                <tr>
+                  <td>L2: 1965–2013</td>
+                  <td>49</td>
+                  <td>−0,0808</td>
+                  <td>−0,0781</td>
+                  <td>0,0708 (0,1000, L=1)</td>
+                  <td>−6,9428 (0,0000, L=0)</td>
+                </tr>
+                <tr>
+                  <td>L2: 2014–2025</td>
+                  <td>12</td>
+                  <td>−0,2735</td>
+                  <td>−0,1898</td>
+                  <td>0,4622 (0,0504, L=1)</td>
+                  <td>−1,4529 (0,5567, L=0)</td>
+                </tr>
+                <tr>
+                  <td>L2: Residuos centrados</td>
+                  <td>103</td>
+                  <td>0,0000</td>
+                  <td>—</td>
+                  <td>0,0553 (0,1000, L=1)</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <td>L1: 1923–1964</td>
+                  <td>42</td>
+                  <td>+0,0396</td>
+                  <td>+0,0380</td>
+                  <td>0,2999 (0,1000, L=2)</td>
+                  <td>−4,9737 (0,0000, L=0)</td>
+                </tr>
+                <tr>
+                  <td>L1: 1965–1978</td>
+                  <td>14</td>
+                  <td>−0,0500</td>
+                  <td>−0,0494</td>
+                  <td>0,2172 (0,1000, L=0)</td>
+                  <td>−1,1712 (0,6859, L=4)</td>
+                </tr>
+                <tr>
+                  <td>L1: 1979–2025</td>
+                  <td>47</td>
+                  <td>−0,1392</td>
+                  <td>−0,1450</td>
+                  <td>0,1342 (0,1000, L=2)</td>
+                  <td>−4,1356 (0,0008, L=0)</td>
+                </tr>
+                <tr>
+                  <td>L1: Residuos centrados</td>
+                  <td>103</td>
+                  <td>0,0000</td>
+                  <td>—</td>
+                  <td>0,0642 (0,1000, L=2)</td>
+                  <td>—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top: 1.15rem; font-size: 0.92rem; color: var(--muted);">En 2025, la hoja registra el salto del TCN Oficial (<strong>51,93</strong> a <strong>301,37</strong>, <strong>+480,34%</strong>) mientras Var. PIB (%) e Inflación permanecen en blanco (<code>&Delta;ln = +0,6332</code>, <strong>+88,37%</strong> discreto). Excluir 2025 confirma e intensifica la raíz unitaria y mantiene intactos los quiebres L2 (1965, 2014):</p>
+          <div class="table-wrap" style="margin-top: 0.75rem;">
+            <table>
+              <caption>Tabla 2 — Sensibilidad excluyendo 2025 provisional (1922–2024 / 1923–2024)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Prueba o detección</th>
+                  <th scope="col">Con 2025 (1922–2025)</th>
+                  <th scope="col">Sin 2025 (1922–2024)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ADF niveles [c + t, AIC]</td>
+                  <td>−0,3731 (p = 0,9877, L = 11)</td>
+                  <td>−0,1847 (p = 0,9918, L = 2)</td>
+                </tr>
+                <tr>
+                  <td>ADF niveles [c + t, BIC]</td>
+                  <td>−1,5267 (p = 0,8198, L = 1)</td>
+                  <td>−0,4788 (p = 0,9842, L = 1)</td>
+                </tr>
+                <tr>
+                  <td>ADF 1.ª diferencia [c, AIC]</td>
+                  <td>−5,7322 (p = 0,0000, L = 0)</td>
+                  <td>−6,1011 (p = 0,0000, L = 0)</td>
+                </tr>
+                <tr>
+                  <td>KPSS 1.ª diferencia [c]</td>
+                  <td>0,7843 (p &lt; 0,01, L = 4)</td>
+                  <td>1,0254 (p &lt; 0,01, L = 4)</td>
+                </tr>
+                <tr>
+                  <td>2 quiebres L2 (medias)</td>
+                  <td>1965, 2014</td>
+                  <td>1965, 2014</td>
+                </tr>
+                <tr>
+                  <td>2 quiebres L1 (medianas)</td>
+                  <td>1965, 1979</td>
+                  <td>1965, 2008</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top: 1.15rem; font-size: 0.92rem; color: var(--muted);">Ninguna especificación alcanza el rango crítico de rechazo de raíz unitaria con dos quiebres (aprox. <strong>−6,1</strong> a <strong>−6,8</strong> al 5%). 1965 actúa como quiebre de pendiente (<code>&gamma;<sub>1</sub> = −0,0314</code>, <code>t = −2,86</code>), 2014 actúa como desplome de nivel (<code>&theta;<sub>2</sub> = −0,9109</code>, <code>t = −6,59</code>) sin cambio significativo de pendiente posterior (<code>&gamma;<sub>2</sub> = +0,0369</code>, <code>t = +1,06</code>), y en (1965, 1979) el giro de pendiente en 1979 es significativo (<code>&gamma;<sub>2</sub> = −0,0334</code>, <code>t = −2,32</code>):</p>
+          <div class="table-wrap" style="margin-top: 0.75rem;">
+            <table>
+              <caption>Tabla 3 — Regresión tipo Perron en niveles ln(PIBpc) con dos quiebres</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Par de quiebres</th>
+                  <th scope="col">n ef. / L</th>
+                  <th scope="col">t(&rho;*) (&rho;*)</th>
+                  <th scope="col">&beta; base (t)</th>
+                  <th scope="col">&theta;<sub>1</sub> nivel (t)</th>
+                  <th scope="col">&gamma;<sub>1</sub> pend. (t)</th>
+                  <th scope="col">&theta;<sub>2</sub> nivel (t)</th>
+                  <th scope="col">&gamma;<sub>2</sub> pend. (t)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>(1965, 2014)</td>
+                  <td>91 / 12</td>
+                  <td>−2,7812 (−0,2948)</td>
+                  <td>+0,0073 (+1,94)</td>
+                  <td>+0,0557 (+0,56)</td>
+                  <td>−0,0314 (−2,86)</td>
+                  <td>−0,9109 (−6,59)</td>
+                  <td>+0,0369 (+1,06)</td>
+                </tr>
+                <tr>
+                  <td>(1965, 1979)</td>
+                  <td>95 / 8</td>
+                  <td>−4,7154 (−0,3042)</td>
+                  <td>+0,0095 (+2,47)</td>
+                  <td>−0,0609 (−0,50)</td>
+                  <td>−0,0096 (−0,75)</td>
+                  <td>+0,0040 (+0,04)</td>
+                  <td>−0,0334 (−2,32)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+      </figure>
 
       </div>
     </section>
